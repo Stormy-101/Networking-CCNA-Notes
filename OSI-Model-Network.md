@@ -1,19 +1,10 @@
-# OSI Model -- Huawei Network Track Revision
-
-## Learning objectives
-
-By the end of this lesson, you should be able to: - Name the seven OSI
-layers in order. - Explain the main responsibility of each layer. -
-Identify common protocols, devices, addresses and PDUs. - Explain
-encapsulation and decapsulation. - Apply the OSI model when
-troubleshooting network problems.
+# OSI Model - Network
 
 ## 1. What is the OSI model?
 
 The **Open Systems Interconnection (OSI) model** is a conceptual
 framework that describes how data moves between networked devices. It
-divides network communication into seven layers. Each layer has specific
-responsibilities and works with the layers above and below it.
+divides network communication into seven layers.
 
 ## 2. The seven layers
 
@@ -345,8 +336,6 @@ Try answering before checking the answer key.
 
 ## 11. Illustrative diagrams
 
-These diagrams use **Mermaid**, which GitHub can render directly in Markdown. They remain editable as text in this repository.
-
 ### Diagram A – The seven OSI layers
 
 ```mermaid
@@ -450,4 +439,5 @@ flowchart TB
     L1 --> L2 --> L3
 ```
 
-> **Exam reminder:** These are simplified teaching diagrams. Real equipment can implement functions across multiple layers; for example, a multilayer switch can perform Layer 2 switching and Layer 3 routing.
+> 
+        
